@@ -150,7 +150,7 @@ export default function App() {
       <header className="top-bar">
         <div>
           <h1>Forum App</h1>
-          <p className="subtitle">Post threads, reply to discussions, and manage entries.</p>
+          <p className="subtitle">Start posting below! :D</p>
         </div>
 
         {user && (
